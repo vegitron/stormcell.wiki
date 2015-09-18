@@ -61,7 +61,7 @@ Map urls to the stormcell app by adding the following to urlpatterns in project/
     $ python manage.py syncdb
     $ python manage.py migrate
 
-You need to get a Google API key.  Direction are ...  Then add the following to your project/settings.py file:
+You need to get a Google API key.  There's a google "wizard" for doing that at https://console.developers.google.com/start/api?id=calendar  Then add the following to your project/settings.py file:
 
         GOOGLE_OAUTH_KEY = '<your Google key>'
         GOOGLE_OAUTH_SECRET = '<your Google secret>'
