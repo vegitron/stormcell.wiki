@@ -72,8 +72,8 @@ https://console.developers.google.com/start/api?id=calendar  You'll want to do r
 
 Then add the following to your project/settings.py file:
 
-        GOOGLE_OAUTH_KEY = '<your Google key>'
-        GOOGLE_OAUTH_SECRET = '<your Google secret>'
+        GOOGLE_OAUTH_KEY = '<your Google Client ID>'
+        GOOGLE_OAUTH_SECRET = '<your Google Client secret>'
         GOOGLE_RETURN_URL = 'http://<your host>:<your port>/google_return'
 
     You should now be able to run your development server:
