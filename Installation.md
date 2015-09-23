@@ -64,11 +64,11 @@ Map urls to the stormcell app by adding the following to urlpatterns in project/
 You need to get a Google API key.  There's a google "wizard" for doing that at 
 https://console.developers.google.com/start/api?id=calendar  You'll want to do roughly the following steps
 
-  # Create a new project
-  # Create a new oauth 2.0 client id
-  # Configure the consent screen
-  # Choose to make a web application
-  # Set the authorized return urls to be http://<your host>:<your port>/google_return
+* Create a new project
+* Create a new oauth 2.0 client id
+* Configure the consent screen
+* Choose to make a web application
+* Set the authorized return urls to be http://<your host>:<your port>/google_return
 
 Then add the following to your project/settings.py file:
 
