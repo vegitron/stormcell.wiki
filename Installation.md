@@ -27,14 +27,14 @@ Step-by-step
 
     Activate your virtualenv:
 
-    cd myuw
+    cd stormcell
     source bin/activate
 
     Install required Python packages with pip:
 
     $ pip install -r requirements.txt
 
-    Create a django project in the myuw dir:
+    Create a django project in the stormcell dir:
 
     $ django-admin.py startproject project .
 
